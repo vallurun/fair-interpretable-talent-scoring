@@ -1,0 +1,28 @@
+{
+  "fields": [
+    {
+      "name": "candidate_id",
+      "type": "int"
+    },
+    {
+      "name": "years_exp",
+      "type": "float"
+    },
+    {
+      "name": "assessment_score",
+      "type": "float"
+    },
+    {
+      "name": "interview_score",
+      "type": "float"
+    },
+    {
+      "name": "gender_binary",
+      "type": "int"
+    },
+    {
+      "name": "hired",
+      "type": "int"
+    }
+  ]
+}
